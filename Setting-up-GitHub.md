@@ -24,6 +24,6 @@ export GH_SECURITY_AUDITOR_OTP_SEED=nzxxiidbebvwk6jb
 
  3. Invoke 2fa every time you use the tool as follows:
 ```shell
-./bin/auditor --organization crashappsec --tokenName GIT_ADMIN --enableScraping --enableStats --username $GH_SECURITY_AUDITOR_USERNAME --password "$GH_SECURITY_AUDITOR_PASSWORD" --otp "$GH_SECURITY_AUDITOR_OTP_SEED"
+./bin/auditor --organization crashappsec --tokenName GIT_ADMIN --enableScraping --enableStats --username $GH_SECURITY_AUDITOR_USERNAME --password "$GH_SECURITY_AUDITOR_PASSWORD" --otpSeed "$GH_SECURITY_AUDITOR_OTP_SEED"
 ```
 
