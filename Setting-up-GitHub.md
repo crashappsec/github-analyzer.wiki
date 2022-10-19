@@ -82,7 +82,7 @@ Official GitHub CLI does not support creating application tokens but we can use
 export GITHUB_APP_ID={from above}
 export GITHUB_INSTALLATION_ID={from above}
 export GITHUB_PRIVATE_KEY={path to .pem file}
-export GH_SECURITY_AUDITOR_TOKEN =$(
+export GH_SECURITY_AUDITOR_TOKEN=$(
     npx obtain-github-app-installation-access-token \
         --appId=$GITHUB_APP_ID \
         --installationId=$GITHUB_INSTALLATION_ID \
@@ -113,12 +113,12 @@ To set it 2FA for this repo, follow the steps below:
 1.  Invoke 2fa every time you use the tool as follows:
 
     ```shell
-    ./bin/auditor \
+    github-analyzer \
         --organization crashappsec \
-        --token $GH_SECURITY_AUDITOR_TOKEN \
+        --token "$GH_SECURITY_AUDITOR_TOKEN" \
         --enableStats \
         --enableScraping \
-        --username $GH_SECURITY_AUDITOR_USERNAME \
+        --username "$GH_SECURITY_AUDITOR_USERNAME" \
         --password "$GH_SECURITY_AUDITOR_PASSWORD" \
         --otpSeed "$GH_SECURITY_AUDITOR_OTP_SEED"
     ```
